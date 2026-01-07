@@ -5,7 +5,6 @@ import { useApp } from '../../contexts/AppContext';
 import { TrackCard } from '../Tracks/TrackCard';
 import { StorageService } from '../../services/storage';
 import BlurText from '../BlurText';
-import { AlbumView } from './AlbumView';
 
 export function RecentlyPlayed() {
   const { state, dispatch } = useApp();
@@ -280,9 +279,6 @@ export function RecentlyPlayed() {
             </motion.section>
           )}
         </AnimatePresence>
-
-        {/* Album Section */}
-        <AlbumView />
 
         {/* Language Suggestions Section - Premium Design */}
         <AnimatePresence>
