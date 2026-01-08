@@ -60,8 +60,8 @@ export function MusicCard({ onToggleMinimize }: MusicCardProps) {
             backgroundSize: 'cover',
             backgroundPosition: 'center',
             backgroundRepeat: 'no-repeat',
-            filter: 'blur(20px) brightness(0.5) saturate(1.5)',
-            WebkitFilter: 'blur(20px) brightness(0.5) saturate(1.5)',
+            filter: 'blur(3px) brightness(0.5) saturate(1.5)',
+            WebkitFilter: 'blur(3px) brightness(0.5) saturate(1.5)',
           }}
         />
         {/* Glassy overlay on background */}
@@ -69,8 +69,8 @@ export function MusicCard({ onToggleMinimize }: MusicCardProps) {
           className="absolute inset-0"
           style={{
             background: 'linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 50%, rgba(0,0,0,0.4) 100%)',
-            backdropFilter: 'blur(12px)',
-            WebkitBackdropFilter: 'blur(12px)',
+            backdropFilter: 'blur(4px)',
+            WebkitBackdropFilter: 'blur(4px)',
           }}
         />
 
